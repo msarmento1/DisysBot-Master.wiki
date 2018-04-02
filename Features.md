@@ -1,5 +1,3 @@
-Features
-
 # #6
 * Improves code performance and legibility.
 
